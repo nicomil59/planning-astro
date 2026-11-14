@@ -1,17 +1,5 @@
 [
   {
-    "Date": "15/10/2026",
-    "Titre": "La Diplomate",
-    "Saison": "Saison 4",
-    "Plateforme": "Netflix"
-  },
-  {
-    "Date": "22/10/2026",
-    "Titre": "Nobody Wants This",
-    "Saison": "Saison 3",
-    "Plateforme": "Netflix"
-  },
-  {
     "Date": "23/10/2026",
     "Titre": "Lupin",
     "Saison": "Partie 4",
@@ -34,5 +22,17 @@
     "Titre": "The Good Daughter",
     "Saison": "Mini-série",
     "Plateforme": "HBO Max"
+  },
+  {
+    "Date": "16/11/2026",
+    "Titre": "La Comtesse de Monte-Cristo",
+    "Saison": "Mini-série",
+    "Plateforme": "TF1 & Netflix"
+  },
+  {
+    "Date": "19/11/2026",
+    "Titre": "The Altruists",
+    "Saison": "Mini-série",
+    "Plateforme": "Netflix"
   }
 ]

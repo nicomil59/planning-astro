@@ -1,226 +1,79 @@
 [
   {
-    "Date": "01/11/2026",
-    "Titre": "Desperate Housewives",
-    "Saison": "Intégrale",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "01/11/2026",
-    "Titre": "Chicago Police Department",
-    "Saison": "Saisons 1 à 4",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "01/11/2026",
-    "Titre": "Heroes",
-    "Saison": "Intégrale",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "01/11/2026",
-    "Titre": "The Walking Dead",
-    "Saison": "Saison 11",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "01/11/2026",
-    "Titre": "Tokyo Ghoul",
-    "Saison": "Saisons 1 et 2",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "01/11/2026",
-    "Titre": "Naruto",
-    "Saison": "Saison 3",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "01/11/2026",
-    "Titre": "I Parry Everything!",
-    "Saison": "Saison 1",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "03/11/2026",
-    "Titre": "Honey Lemon Soda",
-    "Saison": "Saison 1",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "05/11/2026",
-    "Titre": "R.J. Decker",
-    "Saison": "Saison 2",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "11/11/2026",
-    "Titre": "Rivals",
-    "Saison": "Saison 2 partie 2",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "12/11/2026",
-    "Titre": "Le Chemin de la vérité",
-    "Saison": "Saison 1",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
-  },
-  {
-    "Date": "12/11/2026",
-    "Titre": "Body of Proof",
-    "Saison": "Saisons 1 à 3",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "15/11/2026",
-    "Titre": "Hero Without a Class: Who Even Needs Skills?!",
-    "Saison": "Saison 1",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
-  },
-  {
-    "Date": "15/11/2026",
-    "Titre": "Soul Eater",
-    "Saison": "Intégrale",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
-  },
-  {
-    "Date": "15/11/2026",
-    "Titre": "Fightland",
-    "Saison": "Saison 1",
-    "Plateforme": "Paramount+",
-    "Categorie": "Paramount+"
-  },
-  {
     "Date": "16/11/2026",
-    "Titre": "La Comtesse de Monte-Cristo",
-    "Saison": "Mini-série",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
-  },
-  {
-    "Date": "18/11/2026",
-    "Titre": "Vienna Game",
-    "Saison": "Saison 1",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "18/11/2026",
-    "Titre": "Scrubs (2026)",
+    "Titre": "Immeuble partagé",
     "Saison": "Saison 2",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "22/11/2026",
-    "Titre": "Saint-Pierre",
-    "Saison": "Saison 1",
-    "Plateforme": "France 3",
-    "Categorie": "TNT"
-  },
-  {
-    "Date": "22/11/2026",
-    "Titre": "Captain Tsubasa",
-    "Saison": "Saison 1",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "23/11/2026",
-    "Titre": "Snake Killer",
-    "Saison": "Saison 1",
-    "Plateforme": "Polar+",
-    "Categorie": "Câble"
-  },
-  {
-    "Date": "23/11/2026",
-    "Titre": "Oro",
-    "Saison": "Mini-série",
     "Plateforme": "France 2",
     "Categorie": "TNT"
   },
   {
     "Date": "24/11/2026",
-    "Titre": "One Punch Man",
-    "Saison": "Saisons 1 et 2",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "25/11/2026",
-    "Titre": "Tracker",
-    "Saison": "Saison 4",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "26/11/2026",
-    "Titre": "The Hunting Wives",
-    "Saison": "Saison 2",
+    "Titre": "From",
+    "Saison": "Saisons 1 à 3",
     "Plateforme": "Netflix",
     "Categorie": "Netflix"
-  },
-  {
-    "Date": "27/11/2026",
-    "Titre": "Tom et Lola",
-    "Saison": "Saison 3",
-    "Plateforme": "France.tv",
-    "Categorie": "SVOD"
   },
   {
     "Date": "01/12/2026",
-    "Titre": "Trinity (2026)",
-    "Saison": "Mini-série",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
+    "Titre": "Tom et Lola",
+    "Saison": "Saison 3",
+    "Plateforme": "France 3",
+    "Categorie": "TNT"
   },
   {
-    "Date": "04/12/2026",
-    "Titre": "Alice",
-    "Saison": "Mini-série",
-    "Plateforme": "HBO Max",
-    "Categorie": "HBO Max"
+    "Date": "02/12/2026",
+    "Titre": "Capitaine Marleau",
+    "Saison": "Inédit",
+    "Plateforme": "France 2",
+    "Categorie": "TNT"
+  },
+  {
+    "Date": "03/12/2026",
+    "Titre": "Westend Girl",
+    "Saison": "Saison 1",
+    "Plateforme": "Arte",
+    "Categorie": "TNT"
+  },
+  {
+    "Date": "08/12/2026",
+    "Titre": "The Librarians : L'Héritage de Flynn Carson",
+    "Saison": "Saison 2",
+    "Plateforme": "SciFi",
+    "Categorie": "Câble"
   },
   {
     "Date": "13/01/2027",
-    "Titre": "Criminal (2027)",
-    "Saison": "Partie 1",
+    "Titre": "The Spot",
+    "Saison": "Mini-série",
+    "Plateforme": "Disney+",
+    "Categorie": "Disney+"
+  },
+  {
+    "Date": "27/01/2027",
+    "Titre": "She's Fine",
+    "Saison": "Saison 1",
+    "Plateforme": "Apple TV",
+    "Categorie": "Apple TV"
+  },
+  {
+    "Date": "17/02/2027",
+    "Titre": "Surcompensation",
+    "Saison": "Saison 2",
     "Plateforme": "Prime Video",
     "Categorie": "Prime Video"
   },
   {
-    "Date": "19/01/2027",
-    "Titre": "Blue Eye Samurai",
-    "Saison": "Saison 2",
+    "Date": "18/02/2027",
+    "Titre": "The Age of Innocence",
+    "Saison": "Mini-série",
     "Plateforme": "Netflix",
     "Categorie": "Netflix"
   },
   {
-    "Date": "27/01/2027",
-    "Titre": "Criminal (2027)",
-    "Saison": "Partie 2",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "28/04/2027",
-    "Titre": "Off Campus",
+    "Date": "21/05/2027",
+    "Titre": "Avatar : Les sept refuges",
     "Saison": "Saison 2",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
+    "Plateforme": "Paramount+",
+    "Categorie": "Paramount+"
   }
 ]
