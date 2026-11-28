@@ -1,142 +1,212 @@
 [
   {
-    "Date": "26/11/2026",
-    "Titre": "Vise le coeur",
-    "Saison": "Saisons 1 et 2",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
-  },
-  {
-    "Date": "26/11/2026",
-    "Titre": "Les minijusticiers",
-    "Saison": "Saisons 1 à 3",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
-  },
-  {
-    "Date": "26/11/2026",
-    "Titre": "Mix Tape",
+    "Date": "29/11/2026",
+    "Titre": "The Melody of Love",
     "Saison": "Saison 1",
-    "Plateforme": "Arte.tv",
-    "Categorie": "SVOD"
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "01/12/2026",
+    "Titre": "Collect & Praise",
+    "Saison": "Saison 1",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "01/12/2026",
+    "Titre": "Fargo",
+    "Saison": "Saison 5",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "02/12/2026",
+    "Titre": "Le Bon patron",
+    "Saison": "Mini-série",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "04/12/2026",
+    "Titre": "Tout l'amour que portent nos coeurs",
+    "Saison": "Partie 1",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "04/12/2026",
+    "Titre": "Les Brises de décembre",
+    "Saison": "Mini-série",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "04/12/2026",
+    "Titre": "O Saathi Re : À tes côtés",
+    "Saison": "Saison 1",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
   },
   {
     "Date": "05/12/2026",
-    "Titre": "NCIS",
-    "Saison": "Saison 23 (suite)",
-    "Plateforme": "M6",
-    "Categorie": "TNT"
-  },
-  {
-    "Date": "05/12/2026",
-    "Titre": "Brigade du fleuve",
-    "Saison": "Inédit",
-    "Plateforme": "France 3",
-    "Categorie": "TNT"
-  },
-  {
-    "Date": "07/12/2026",
-    "Titre": "Dexter : Resurrection",
-    "Saison": "Saison 2",
-    "Plateforme": "Canal+",
-    "Categorie": "Canal+"
-  },
-  {
-    "Date": "07/12/2026",
-    "Titre": "The Twelve",
-    "Saison": "Saison 3",
-    "Plateforme": "Polar+",
-    "Categorie": "Câble"
-  },
-  {
-    "Date": "07/12/2026",
-    "Titre": "Noir comme neige",
-    "Saison": "Inédit",
-    "Plateforme": "France 2",
-    "Categorie": "TNT"
+    "Titre": "Gift",
+    "Saison": "Saison 1",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
   },
   {
     "Date": "08/12/2026",
-    "Titre": "Recap",
+    "Titre": "À fleur d'eau",
+    "Saison": "Saison 2",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "08/12/2026",
+    "Titre": "C.B. Strike : marée fatale",
+    "Saison": "Saison 5",
+    "Plateforme": "HBO Max",
+    "Categorie": "HBO Max"
+  },
+  {
+    "Date": "09/12/2026",
+    "Titre": "Validé",
+    "Saison": "Saison 3",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "09/12/2026",
+    "Titre": "Nous, les arnaqueurs",
     "Saison": "Saison 1",
-    "Plateforme": "OCS",
-    "Categorie": "OCS"
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "09/12/2026",
+    "Titre": "La Révolte",
+    "Saison": "Saison 1",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
   },
   {
     "Date": "10/12/2026",
-    "Titre": "Mais qui diable est Hamish ?",
+    "Titre": "Le Meurtre de JonBenét Ramsey",
     "Saison": "Mini-série",
-    "Plateforme": "Paramount+",
-    "Categorie": "Paramount+"
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
   },
   {
     "Date": "11/12/2026",
-    "Titre": "Garfield (2026)",
-    "Saison": "Saison 1",
-    "Plateforme": "Paramount+",
-    "Categorie": "Paramount+"
+    "Titre": "Saltimbanques",
+    "Saison": "Partie 1",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
   },
   {
-    "Date": "13/12/2026",
-    "Titre": "Outlander",
-    "Saison": "Saison 7 partie 1",
-    "Plateforme": "Teva",
+    "Date": "15/12/2026",
+    "Titre": "Meurtres sous le gui",
+    "Saison": "Saison 3",
+    "Plateforme": "AB1",
     "Categorie": "Câble"
   },
   {
-    "Date": "18/12/2026",
-    "Titre": "La Grande vie",
+    "Date": "15/12/2026",
+    "Titre": "Sunshine Girls",
     "Saison": "Saison 1",
     "Plateforme": "Netflix",
     "Categorie": "Netflix"
   },
   {
-    "Date": "27/12/2026",
-    "Titre": "Meurtres à Åre ",
+    "Date": "15/12/2026",
+    "Titre": "Vida",
+    "Saison": "Intégrale",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "16/12/2026",
+    "Titre": "La Cage",
     "Saison": "Saison 2",
     "Plateforme": "Netflix",
     "Categorie": "Netflix"
   },
   {
-    "Date": "01/01/2027",
-    "Titre": "Véto des villes",
-    "Saison": "Saison 2",
+    "Date": "16/12/2026",
+    "Titre": "Les Fidèles",
+    "Saison": "Saison 1",
     "Plateforme": "Netflix",
     "Categorie": "Netflix"
   },
   {
-    "Date": "14/01/2027",
-    "Titre": "Le Problème à 3 corps",
-    "Saison": "Saison 2",
+    "Date": "17/12/2026",
+    "Titre": "Enfin ouvrir les yeux !",
+    "Saison": "Mini-série",
     "Plateforme": "Netflix",
     "Categorie": "Netflix"
   },
   {
-    "Date": "21/01/2027",
-    "Titre": "Ginny & Georgia",
+    "Date": "17/12/2026",
+    "Titre": "Sur une terre étrangère",
+    "Saison": "Saison 1",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "17/12/2026",
+    "Titre": "Quiztopia, le quiz du peuple",
+    "Saison": "Saison 1",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "18/12/2026",
+    "Titre": "Le Blues du maestro",
     "Saison": "Saison 4",
     "Plateforme": "Netflix",
     "Categorie": "Netflix"
   },
   {
-    "Date": "17/02/2027",
-    "Titre": "Invincible",
-    "Saison": "Saison 5",
+    "Date": "20/12/2026",
+    "Titre": "Iryu Team Medical Dragon",
+    "Saison": "Saison 4",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "21/12/2026",
+    "Titre": "Krypto sauve la situation",
+    "Saison": "Saison 2",
+    "Plateforme": "HBO Max",
+    "Categorie": "HBO Max"
+  },
+  {
+    "Date": "31/12/2026",
+    "Titre": "Retour à Sullivan's Crossing",
+    "Saison": "Saison 3",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "07/01/2027",
+    "Titre": "Baywatch",
+    "Saison": "Saison 1",
     "Plateforme": "Prime Video",
     "Categorie": "Prime Video"
   },
   {
-    "Date": "19/02/2027",
-    "Titre": "Présumé Innocent",
-    "Saison": "Saison 2",
-    "Plateforme": "Apple TV",
-    "Categorie": "Apple TV"
+    "Date": "08/01/2027",
+    "Titre": "The Pitt",
+    "Saison": "Saison 3",
+    "Plateforme": "HBO Max",
+    "Categorie": "HBO Max"
   },
   {
-    "Date": "16/04/2027",
-    "Titre": "Wild Things",
-    "Saison": "Mini-série",
-    "Plateforme": "Apple TV",
-    "Categorie": "Apple TV"
+    "Date": "18/01/2027",
+    "Titre": "Sakamoto Days",
+    "Saison": "Saison 2",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
   }
 ]
