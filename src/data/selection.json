@@ -1,17 +1,5 @@
 [
   {
-    "Date": "16/11/2026",
-    "Titre": "La Comtesse de Monte-Cristo",
-    "Saison": "Mini-série",
-    "Plateforme": "TF1 & Netflix"
-  },
-  {
-    "Date": "19/11/2026",
-    "Titre": "The Altruists",
-    "Saison": "Mini-série",
-    "Plateforme": "Netflix"
-  },
-  {
     "Date": "25/11/2026",
     "Titre": "Blade Runner 2099",
     "Saison": "Mini-série",
@@ -34,5 +22,17 @@
     "Titre": "Orgueil et préjugés (2026)",
     "Saison": "Mini-série",
     "Plateforme": "Netflix"
+  },
+    {
+    "Date": "07/12/2026",
+    "Titre": "Dexter : Resurrection",
+    "Saison": "Saison 2",
+    "Plateforme": "Canal+"
+  },
+    {
+    "Date": "08/12/2026",
+    "Titre": "Only Murders in The Building",
+    "Saison": "Saison 6",
+    "Plateforme": "Disney+"
   }
 ]
