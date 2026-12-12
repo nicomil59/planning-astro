@@ -1,17 +1,22 @@
 [
   {
-    "titre": "Only Murders in London",
-    "videoId": "STzH81c5YuY",
-    "plateforme": "Disney+ le 8 décembre"
+    "titre": "The Spot",
+    "videoId": "sPv7MWNa5NA",
+    "plateforme": "Disney+ le 13 janvier"
   },
   {
-    "titre": "The Studio saison 2",
-    "videoId": "1KooqnG5C00",
-    "plateforme": "Apple TV le 17 mars"
+    "titre": "Harry Potter",
+    "videoId": "gckZozxZKo8",
+    "plateforme": "HBO Max le 25 décembre"
   },
   {
-    "titre": "Emily in Paris saison 6",
-    "videoId": "wV5SxGei7jU",
-    "plateforme": "Netflix le 24 décembre"
+    "titre": "The Wanted Man",
+    "videoId": "2o9jxSFRiMw",
+    "plateforme": "Apple TV le 6 janvier"
+  },
+  {
+    "titre": "Vought Rising",
+    "videoId": "Ql3EkErPqtM",
+    "plateforme": "Prime Video le 3 mars"
   }
 ]

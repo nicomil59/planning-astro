@@ -1,240 +1,128 @@
 [
   {
-    "Date": "26/11/2026",
-    "Titre": "Un Noël philippin",
-    "Saison": "Saison 1",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
-  },
-  {
-    "Date": "01/12/2026",
-    "Titre": "Ruthless",
-    "Saison": "Saison 6 partie 2",
-    "Plateforme": "Paramount+",
-    "Categorie": "Paramount+"
-  },
-  {
-    "Date": "01/12/2026",
-    "Titre": "Charmed",
-    "Saison": "Intégrale",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "01/12/2026",
-    "Titre": "Naruto",
-    "Saison": "Saison 4",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "01/12/2026",
-    "Titre": "Fargo",
-    "Saison": "Saison 5",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "01/12/2026",
-    "Titre": "Veronica Mars",
-    "Saison": "Intégrale",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "04/12/2026",
-    "Titre": "The Devil's Hour",
-    "Saison": "Saison 3",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "07/12/2026",
-    "Titre": "One Piece",
-    "Saison": "L'arc Egg Head",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "07/12/2026",
+    "Date": "22/12/2026",
     "Titre": "The Chosen",
     "Saison": "Saison 6",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
+    "Plateforme": "CStar",
+    "Categorie": "TNT"
   },
   {
-    "Date": "10/12/2026",
-    "Titre": "Lil Kev",
-    "Saison": "Saisons 1 et 2",
-    "Plateforme": "Paramount+",
-    "Categorie": "Paramount+"
+    "Date": "27/12/2026",
+    "Titre": "Mystères au Paradis",
+    "Saison": "Inédits",
+    "Plateforme": "France 3",
+    "Categorie": "TNT"
   },
   {
-    "Date": "10/12/2026",
-    "Titre": "Pep's",
-    "Saison": "Saisons 1 et 2",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
+    "Date": "28/12/2026",
+    "Titre": "Joséphine, ange gardien",
+    "Saison": "Inédit",
+    "Plateforme": "TF1",
+    "Categorie": "TNT"
   },
   {
-    "Date": "11/12/2026",
-    "Titre": "Esprits Criminels",
-    "Saison": "Saison 18",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "14/12/2026",
-    "Titre": "9-1-1 : Nashville",
-    "Saison": "Saison 2",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "15/12/2026",
-    "Titre": "The Madison",
-    "Saison": "Saison 1",
-    "Plateforme": "Paramount+",
-    "Categorie": "Paramount+"
-  },
-  {
-    "Date": "15/12/2026",
-    "Titre": "Doc",
-    "Saison": "Saisons 1 à 3",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "16/12/2026",
-    "Titre": "Call Me Bae",
-    "Saison": "Saison 2",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "18/12/2026",
-    "Titre": "Le Conte de deux cités",
-    "Saison": "Mini-série",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "23/12/2026",
-    "Titre": "Twisted Wonderland The Animation",
-    "Saison": "Saison 2",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "23/12/2026",
-    "Titre": "Lucky Luke",
-    "Saison": "Saison 1",
+    "Date": "28/12/2026",
+    "Titre": "Meurtres au Paradis",
+    "Saison": "Inédit",
     "Plateforme": "France 2",
     "Categorie": "TNT"
   },
   {
-    "Date": "26/12/2026",
-    "Titre": "The Lowdown",
-    "Saison": "Saison 2",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "31/12/2026",
-    "Titre": "The Day",
-    "Saison": "Saison 1",
-    "Plateforme": "Paramount+",
-    "Categorie": "Paramount+"
-  },
-  {
-    "Date": "31/12/2026",
-    "Titre": "Les Frères Scott",
+    "Date": "01/01/2027",
+    "Titre": "The Vampire Diaries",
     "Saison": "Intégrale",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
+    "Plateforme": "M6+",
+    "Categorie": "SVOD"
   },
   {
-    "Date": "31/12/2026",
-    "Titre": "Nos chers voisins",
-    "Saison": "Saisons 1 et 2",
-    "Plateforme": "Prime Video",
-    "Categorie": "Prime Video"
-  },
-  {
-    "Date": "31/12/2026",
-    "Titre": "The Walking Dead",
-    "Saison": "Saison 11",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
+    "Date": "05/01/2027",
+    "Titre": "FBI",
+    "Saison": "Saison 8",
+    "Plateforme": "Série Club",
+    "Categorie": "Câble"
   },
   {
     "Date": "06/01/2027",
-    "Titre": "Portraits of Delusion",
-    "Saison": "Saison 1",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
-  },
-  {
-    "Date": "20/01/2027",
-    "Titre": "Ahsoka",
+    "Titre": "The Light in The Hall - Still Waters",
     "Saison": "Saison 2",
-    "Plateforme": "Disney+",
-    "Categorie": "Disney+"
+    "Plateforme": "Polar+",
+    "Categorie": "Câble"
   },
   {
-    "Date": "20/01/2027",
-    "Titre": "The Ms. Pat Show",
-    "Saison": "Saison 6",
-    "Plateforme": "Paramount+",
-    "Categorie": "Paramount+"
+    "Date": "06/01/2027",
+    "Titre": "The Wanted Man",
+    "Saison": "Saison 1",
+    "Plateforme": "Apple TV",
+    "Categorie": "Apple TV"
   },
   {
-    "Date": "04/02/2027",
-    "Titre": "The One Piece",
+    "Date": "06/01/2027",
+    "Titre": "La Part du mal",
+    "Saison": "Mini-série",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "07/01/2027",
+    "Titre": "Les Échos de Parrish Station",
+    "Saison": "Saison 1",
+    "Plateforme": "SciFi",
+    "Categorie": "Câble"
+  },
+  {
+    "Date": "07/01/2027",
+    "Titre": "Poseuse",
+    "Saison": "Mini-série",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "08/01/2027",
+    "Titre": "Dad's House",
     "Saison": "Saison 1",
     "Plateforme": "Netflix",
     "Categorie": "Netflix"
   },
   {
-    "Date": "08/02/2027",
-    "Titre": "I Love LA",
+    "Date": "11/01/2027",
+    "Titre": "Bookish",
+    "Saison": "Saison 2",
+    "Plateforme": "Polar+",
+    "Categorie": "Câble"
+  },
+  {
+    "Date": "27/01/2027",
+    "Titre": "Le Coup du destin",
+    "Saison": "Saison 1",
+    "Plateforme": "Netflix",
+    "Categorie": "Netflix"
+  },
+  {
+    "Date": "22/02/2027",
+    "Titre": "A Knight of The Seven Kingdoms",
     "Saison": "Saison 2",
     "Plateforme": "HBO Max",
     "Categorie": "HBO Max"
   },
   {
+    "Date": "22/02/2027",
+    "Titre": "The Walking Dead: Daryl Dixon",
+    "Saison": "Saison 4",
+    "Plateforme": "Paramount+",
+    "Categorie": "Paramount+"
+  },
+  {
     "Date": "24/02/2027",
-    "Titre": "Ballard",
+    "Titre": "KRANK Berlin",
     "Saison": "Saison 2",
+    "Plateforme": "Apple TV",
+    "Categorie": "Apple TV"
+  },
+  {
+    "Date": "03/03/2027",
+    "Titre": "Vought : Les Origines",
+    "Saison": "Saison 1",
     "Plateforme": "Prime Video",
     "Categorie": "Prime Video"
-  },
-  {
-    "Date": "17/03/2027",
-    "Titre": "The Studio",
-    "Saison": "Saison 2",
-    "Plateforme": "Apple TV",
-    "Categorie": "Apple TV"
-  },
-  {
-    "Date": "25/03/2027",
-    "Titre": "Kennedy",
-    "Saison": "Saison 1",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
-  },
-  {
-    "Date": "31/03/2027",
-    "Titre": "The Morning Show",
-    "Saison": "Saison 5",
-    "Plateforme": "Apple TV",
-    "Categorie": "Apple TV"
-  },
-  {
-    "Date": "25/06/2027",
-    "Titre": "Steel Ball Run Jojo's Bizarre Adventure",
-    "Saison": "Etapes 4 à 6",
-    "Plateforme": "Netflix",
-    "Categorie": "Netflix"
   }
 ]
